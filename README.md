@@ -1,5 +1,7 @@
 # SE2Sorter
 
+Built with Claude Code
+
 Space Engineers 2 prototype plugin: the Conveyor Sorter works like the one in Space Engineers 1. It is a one-way
 conveyor link that can whitelist or blacklist items, in both the large-grid and small-grid sizes.
 
