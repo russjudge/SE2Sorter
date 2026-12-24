@@ -1,0 +1,55 @@
+{
+    "$Bundles":  {
+                     "Game2":  "4.1.1.97",
+                     "System.Runtime":  "1.0.0.0",
+                     "VRage":  "4.1.1.97"
+                 },
+    "$Type":  "VRage:Keen.VRage.DCS.Definitions.EntityCompositeDefinitionObjectBuilder",
+    "$Value":  {
+                   "Guid":  "c0f7e2a1-5b3d-4e8f-9a26-7d41b8e9c010",
+                   "TagSlots":  {
+                                    "$DeltaEncoded":  true,
+                                    "RemovedKeys":  [
+
+                                                    ],
+                                    "ModifiedKeys":  [
+                                                         {
+                                                             "$Key":  "FilterComponent",
+                                                             "$Value":  "c0f7e2a1-5b3d-4e8f-9a26-7d41b8e9c002"
+                                                         }
+                                                     ]
+                                },
+                   "Components":  {
+                                      "$DeltaEncoded":  true,
+                                      "Keys":  [
+                                                   "b7bf405c-71aa-46a1-a5ec-4c690f2ab7e3",
+                                                   "e58b8f69-45da-40d4-82b0-f1a82564a53a",
+                                                   "d358358e-30b3-484a-b8b8-2e5568c7298b",
+                                                   "bc5652a0-1296-4040-adc3-a2b9c35d5afc",
+                                                   "4f2bc5f9-6a6d-4347-a1eb-5937cbce6727",
+                                                   "1f792cb4-64c8-41e7-9b71-1fbc68598714",
+                                                   "c0f7e2a1-5b3d-4e8f-9a26-7d41b8e9c002"
+                                               ],
+                                      "Changed":  [
+                                                      {
+                                                          "Kind":  "Update",
+                                                          "Index":  5,
+                                                          "Value":  {
+                                                                        "Definition":  "c0f7e2a1-5b3d-4e8f-9a26-7d41b8e9c001"
+                                                                    }
+                                                      },
+                                                      {
+                                                          "Kind":  "Insert",
+                                                          "Index":  6,
+                                                          "Value":  {
+                                                                        "Definition":  null,
+                                                                        "Type":  "Game2:Keen.Game2.Simulation.WorldObjects.CubeBlocks.ResourceDistribution.Conveyors.FilterComponent"
+                                                                    }
+                                                      }
+                                                  ],
+                                      "Removed":  [
+
+                                                  ]
+                                  }
+               }
+}

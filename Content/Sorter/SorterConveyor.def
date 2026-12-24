@@ -1,0 +1,49 @@
+{
+    "$Bundles":  {
+                     "Game2":  "4.1.1.97",
+                     "System.Runtime":  "1.0.0.0",
+                     "VRage":  "4.1.1.97"
+                 },
+    "$Type":  "Game2:Keen.Game2.Simulation.WorldObjects.CubeBlocks.ResourceDistribution.Conveyors.ConveyorComponentDefinitionObjectBuilder",
+    "$Value":  {
+                   "Guid":  "c0f7e2a1-5b3d-4e8f-9a26-7d41b8e9c001",
+                   "ConveyorSubgraph":  {
+                                            "Nodes":  {
+                                                          "_data":  [
+                                                                        {
+                                                                            "Key":  "c0f7e2a1-5b3d-4e8f-9a26-7d41b8e9c030",
+                                                                            "Value":  {
+                                                                                          "ConnectedEdges":  {
+                                                                                                                 "_data":  [
+                                                                                                                               {
+                                                                                                                                   "Key":  "c0f7e2a1-5b3d-4e8f-9a26-7d41b8e9c031",
+                                                                                                                                   "Value":  {
+                                                                                                                                                 "$Type":  "Game2:Keen.Game2.Simulation.WorldObjects.CubeGrids.ResourceDistribution.Conveyors.ConveyorSubgraphNode+ExternalEdge",
+                                                                                                                                                 "Id":  0,
+                                                                                                                                                 "DummyName":  "ConveyorBack"
+                                                                                                                                             }
+                                                                                                                               },
+                                                                                                                               {
+                                                                                                                                   "Key":  "c0f7e2a1-5b3d-4e8f-9a26-7d41b8e9c032",
+                                                                                                                                   "Value":  {
+                                                                                                                                                 "$Type":  "Game2:Keen.Game2.Simulation.WorldObjects.CubeGrids.ResourceDistribution.Conveyors.ConveyorSubgraphNode+ExternalEdge",
+                                                                                                                                                 "Id":  1,
+                                                                                                                                                 "DummyName":  "ConveyorFront"
+                                                                                                                                             }
+                                                                                                                               }
+                                                                                                                           ]
+                                                                                                             },
+                                                                                          "InventoryTags":  {
+                                                                                                                "_data":  [
+
+                                                                                                                          ]
+                                                                                                            },
+                                                                                          "FilterTag":  "FilterComponent",
+                                                                                          "FilterOutputEdge":  1
+                                                                                      }
+                                                                        }
+                                                                    ]
+                                                      }
+                                        }
+               }
+}
